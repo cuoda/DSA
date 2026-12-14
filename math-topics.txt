@@ -1,0 +1,1237 @@
+1. Foundations of Mathematics
+- 1.1 Number Systems
+- Natural Numbers
+- Whole Numbers
+- Integers
+- Rational Numbers
+- Irrational Numbers
+- Real Numbers
+- Complex Numbers
+- 1.2 Basic Arithmetic
+- Addition, Subtraction, Multiplication, Division
+- Fractions and Decimals
+- Ratios and Proportions
+- Percentages
+- Exponents and Powers
+- Roots and Radicals
+- Absolute Value
+- 1.3 Algebra
+- Variables and Constants
+- Algebraic Expressions
+- Linear Equations
+- Quadratic Equations
+- Polynomial Equations
+- Inequalities
+- Logarithms
+- Exponential Functions
+- Factorization
+- 1.4 Functions
+- Definition of Functions
+- Domain and Range
+- Injective, Surjective, Bijective Functions
+- Composite Functions
+- Inverse Functions
+- Piecewise Functions
+- Exponential and Logarithmic Functions
+- Trigonometric Functions
+- 1.5 Mathematical Logic and Proofs
+- Propositions
+- Logical Operators
+- Quantifiers
+- Implications
+- Set Theory
+- Mathematical Induction
+- Direct Proof
+- Proof by Contradiction
+- Counterexamples
+2. Linear Algebra
+- 2.1 Vector Fundamentals
+- Scalars and Vectors
+- Vector Representation
+- Vector Operations
+- Vector Addition and Subtraction
+- Scalar Multiplication
+- Dot Product
+- Cross Product
+- Vector Norms
+- Unit Vectors
+- Distance Between Vectors
+- Angles Between Vectors
+- 2.2 Vector Spaces
+- Vector Spaces
+- Subspaces
+- Linear Combinations
+- Linear Independence and Dependence
+- Span
+- Basis
+- Dimension
+- Row Space
+- Column Space
+- Null Space
+- Left Null Space
+- 2.3 Matrices
+- Matrix Fundamentals
+- Types of Matrices
+- Matrix Addition and Subtraction
+- Matrix Multiplication
+- Matrix Transpose
+- Symmetric and Skew-Symmetric Matrices
+- Identity Matrix
+- Diagonal Matrix
+- Triangular Matrix
+- Orthogonal Matrix
+- Matrix Inverse
+- Matrix Rank
+- Trace of Matrix
+- 2.4 Systems of Linear Equations
+- Linear Equations
+- Matrix Representation
+- Row and Column Pictures
+- Gaussian Elimination
+- Gauss-Jordan Elimination
+- Echelon Form
+- Reduced Row Echelon Form
+- Rank-Nullity Theorem
+- Consistency of Linear Systems
+- 2.5 Determinants
+- Determinant Fundamentals
+- Properties of Determinants
+- Cofactors
+- Minors
+- Adjoint Matrix
+- Determinant and Invertibility
+- Geometric Interpretation
+- 2.6 Linear Transformations
+- Linear Maps
+- Kernel and Image
+- Matrix Representation
+- Change of Basis
+- Coordinate Transformations
+- Composition of Linear Transformations
+- Similarity Transformations
+- 2.7 Eigenvalues and Eigenvectors
+- Characteristic Polynomial
+- Eigenvalues
+- Eigenvectors
+- Algebraic and Geometric Multiplicity
+- Eigenspaces
+- Diagonalization
+- Symmetric Matrix Diagonalization
+- Spectral Theorem
+- 2.8 Matrix Decompositions
+- LU Decomposition
+- QR Decomposition
+- Cholesky Decomposition
+- Eigenvalue Decomposition
+- Singular Value Decomposition (SVD)
+- Polar Decomposition
+- Low-Rank Approximation
+- 2.9 Advanced Linear Algebra
+- Positive Definite Matrices
+- Positive Semidefinite Matrices
+- Quadratic Forms
+- Matrix Norms
+- Condition Numbers
+- Orthogonal Projections
+- Pseudoinverse
+- Kronecker Product
+- Hadamard Product
+- Tensor Algebra
+- Spectral Theory
+3. Discrete Mathematics and Combinatorics
+- 3.1 Set Theory
+- Sets and Subsets
+- Union, Intersection, Difference
+- Cartesian Products
+- Power Sets
+- Set Identities
+- 3.2 Relations and Functions
+- Equivalence Relations
+- Partial Orders
+- Equivalence Classes
+- Functions and Mappings
+- 3.3 Combinatorics
+- Fundamental Counting Principle
+- Permutations
+- Combinations
+- Binomial Theorem
+- Multinomial Theorem
+- Pigeonhole Principle
+- Inclusion-Exclusion Principle
+- 3.4 Graph Theory
+- Graph Fundamentals
+- Directed and Undirected Graphs
+- Weighted Graphs
+- Paths and Cycles
+- Trees
+- Connected Components
+- Adjacency Matrix
+- Incidence Matrix
+- Graph Laplacian
+- Spectral Graph Theory
+- 3.5 Discrete Structures
+- Recurrence Relations
+- Generating Functions
+- Boolean Algebra
+- Discrete Sequences
+- Asymptotic Notation
+4. Calculus
+- 4.1 Limits
+- Limits
+- One-Sided Limits
+- Infinite Limits
+- Limits at Infinity
+- Limit Laws
+- 4.2 Continuity
+- Continuity of Functions
+- Types of Discontinuities
+- Intermediate Value Theorem
+- Extreme Value Theorem
+- 4.3 Differential Calculus
+- Derivatives
+- Differentiation Rules
+- Chain Rule
+- Product Rule
+- Quotient Rule
+- Implicit Differentiation
+- Higher-Order Derivatives
+- Taylor Series
+- Maclaurin Series
+- 4.4 Applications of Derivatives
+- Maxima and Minima
+- Increasing and Decreasing Functions
+- Concavity
+- Inflection Points
+- Mean Value Theorem
+- L'Hôpital's Rule
+- 4.5 Integral Calculus
+- Antiderivatives
+- Indefinite Integrals
+- Definite Integrals
+- Integration Techniques
+- Integration by Parts
+- Substitution
+- Improper Integrals
+- Fundamental Theorem of Calculus
+- 4.6 Multivariable Calculus
+- Functions of Multiple Variables
+- Partial Derivatives
+- Directional Derivatives
+- Gradient
+- Jacobian
+- Hessian
+- Total Differentiation
+- Multivariable Chain Rule
+- Multiple Integrals
+- Double and Triple Integrals
+- Change of Variables
+- Lagrange Multipliers
+- 4.7 Vector Calculus
+- Scalar Fields
+- Vector Fields
+- Gradient
+- Divergence
+- Curl
+- Line Integrals
+- Surface Integrals
+- Green's Theorem
+- Stokes' Theorem
+- Divergence Theorem
+- 4.8 Matrix Calculus
+- Vector Derivatives
+- Matrix Derivatives
+- Gradients of Matrix Functions
+- Jacobian Matrices
+- Hessian Matrices
+- Trace Derivatives
+- Matrix Chain Rule
+- Derivatives of Determinants
+- Derivatives of Matrix Inverses
+5. Probability Theory
+- 5.1 Probability Fundamentals
+- Sample Spaces
+- Events
+- Probability Axioms
+- Mutually Exclusive Events
+- Independent Events
+- Dependent Events
+- 5.2 Conditional Probability
+- Conditional Probability
+- Multiplication Rule
+- Law of Total Probability
+- Bayes' Theorem
+- Independence
+- 5.3 Random Variables
+- Discrete Random Variables
+- Continuous Random Variables
+- PMF
+- PDF
+- CDF
+- Quantile Functions
+- 5.4 Expectation and Moments
+- Expected Value
+- Variance
+- Standard Deviation
+- Higher-Order Moments
+- Covariance
+- Correlation
+- Conditional Expectation
+- 5.5 Probability Distributions
+- Bernoulli Distribution
+- Binomial Distribution
+- Multinomial Distribution
+- Poisson Distribution
+- Uniform Distribution
+- Normal Distribution
+- Multivariate Gaussian
+- Exponential Distribution
+- Gamma Distribution
+- Beta Distribution
+- Dirichlet Distribution
+- Student's t-Distribution
+- Chi-Square Distribution
+- Categorical Distribution
+- 5.6 Joint Probability
+- Joint Distributions
+- Marginal Distributions
+- Conditional Distributions
+- Independence of Random Variables
+- Conditional Independence
+- Covariance Matrices
+- 5.7 Advanced Probability
+- Law of Large Numbers
+- Central Limit Theorem
+- Concentration Inequalities
+- Chernoff Bounds
+- Hoeffding's Inequality
+- Markov's Inequality
+- Jensen's Inequality
+- Union Bound
+6. Statistics and Mathematical Statistics
+- 6.1 Descriptive Statistics
+- Mean, Median, Mode
+- Variance and Standard Deviation
+- Range
+- Quartiles
+- IQR
+- Skewness
+- Kurtosis
+- 6.2 Sampling Theory
+- Population and Sample
+- Sampling Methods
+- Sampling Distribution
+- Standard Error
+- Sampling Bias
+- 6.3 Statistical Estimation
+- Point Estimation
+- Interval Estimation
+- Estimators
+- Bias
+- Consistency
+- Efficiency
+- Sufficiency
+- Maximum Likelihood Estimation
+- Maximum A Posteriori Estimation
+- Method of Moments
+- 6.4 Hypothesis Testing
+- Null and Alternative Hypotheses
+- Significance Levels
+- P-Values
+- Type I and Type II Errors
+- Statistical Power
+- Z-Test
+- T-Test
+- Chi-Square Test
+- ANOVA
+- 6.5 Bayesian Statistics
+- Prior Distribution
+- Likelihood
+- Posterior Distribution
+- Bayesian Inference
+- Conjugate Priors
+- Posterior Predictive Distribution
+- 6.6 Regression Statistics
+- Simple Linear Regression
+- Multiple Linear Regression
+- Least Squares
+- Residual Analysis
+- R-Squared
+- Statistical Significance
+- Logistic Regression Mathematics
+7. Optimization Theory
+- 7.1 Optimization Fundamentals
+- Objective Functions
+- Constraints
+- Feasible Regions
+- Local and Global Optima
+- Stationary Points
+- 7.2 Unconstrained Optimization
+- First-Order Conditions
+- Second-Order Conditions
+- Gradient-Based Optimization
+- Hessian-Based Optimization
+- 7.3 Convex Optimization
+- Convex Sets
+- Convex Functions
+- Strict Convexity
+- Strong Convexity
+- Convex Optimization Problems
+- Optimality Conditions
+- 7.4 Constrained Optimization
+- Equality Constraints
+- Inequality Constraints
+- Lagrange Multipliers
+- KKT Conditions
+- Lagrangian Duality
+- Primal-Dual Optimization
+- 7.5 Numerical Optimization
+- Gradient Descent
+- Stochastic Gradient Descent
+- Mini-Batch Gradient Descent
+- Momentum
+- Nesterov Acceleration
+- AdaGrad
+- RMSProp
+- Adam
+- Newton's Method
+- Quasi-Newton Methods
+- BFGS and L-BFGS
+- 7.6 Advanced Optimization
+- Proximal Gradient Methods
+- Coordinate Descent
+- Projected Gradient Descent
+- ADMM
+- Subgradient Methods
+- Non-Convex Optimization
+- Saddle Points
+- Convergence Analysis
+- Regret Minimization
+8. Information Theory
+- 8.1 Information Fundamentals
+- Information Content
+- Self-Information
+- Entropy
+- Joint Entropy
+- Conditional Entropy
+- 8.2 Information Measures
+- Cross-Entropy
+- KL Divergence
+- Jensen-Shannon Divergence
+- Mutual Information
+- Conditional Mutual Information
+- 8.3 Advanced Information Theory
+- Differential Entropy
+- Relative Entropy
+- Data Processing Inequality
+- Information Bottleneck
+- Rate-Distortion Theory
+- Channel Capacity
+- Coding Theory
+9. Numerical Analysis and Scientific Computing Mathematics
+- 9.1 Numerical Fundamentals
+- Floating-Point Numbers
+- Numerical Precision
+- Rounding Errors
+- Truncation Errors
+- Error Propagation
+- 9.2 Numerical Linear Algebra
+- Iterative Solvers
+- Jacobi Method
+- Gauss-Seidel Method
+- Conjugate Gradient
+- Numerical Matrix Factorization
+- 9.3 Numerical Calculus
+- Numerical Differentiation
+- Numerical Integration
+- Finite Difference Methods
+- Finite Element Fundamentals
+- 9.4 Stability and Convergence
+- Numerical Stability
+- Conditioning
+- Convergence Rates
+- Error Bounds
+10. Stochastic Processes
+- 10.1 Fundamentals
+- Stochastic Processes
+- Random Sequences
+- Time Series
+- Stationarity
+- Autocorrelation
+- 10.2 Markov Processes
+- Markov Property
+- Markov Chains
+- Transition Matrices
+- State Transition Probabilities
+- Stationary Distributions
+- Absorbing Markov Chains
+- 10.3 Advanced Stochastic Processes
+- Markov Decision Processes
+- Martingales
+- Poisson Processes
+- Brownian Motion
+- Wiener Processes
+- Stochastic Differential Equations
+- Ito's Lemma
+11. Real Analysis and Measure Theory
+- 11.1 Real Analysis
+- Real Number Properties
+- Sequences
+- Series
+- Convergence
+- Cauchy Sequences
+- Limits of Functions
+- Continuity
+- Uniform Continuity
+- Differentiability
+- Uniform Convergence
+- 11.2 Advanced Real Analysis
+- Open and Closed Sets
+- Compactness
+- Completeness
+- Metric Spaces
+- Normed Spaces
+- 11.3 Measure Theory
+- Sigma-Algebras
+- Measures
+- Measurable Functions
+- Lebesgue Measure
+- Lebesgue Integration
+- Convergence Theorems
+- Dominated Convergence
+- Monotone Convergence
+12. Functional Analysis
+- 12.1 Vector and Function Spaces
+- Normed Vector Spaces
+- Banach Spaces
+- Inner Product Spaces
+- Hilbert Spaces
+- Orthogonal Functions
+- 12.2 Advanced Functional Analysis
+- Linear Operators
+- Bounded Operators
+- Operator Norms
+- Eigenfunctions
+- Spectral Theory
+- Reproducing Kernel Hilbert Spaces (RKHS)
+13. Differential Equations and Dynamical Systems
+- 13.1 Ordinary Differential Equations
+- First-Order ODEs
+- Higher-Order ODEs
+- Linear ODEs
+- Nonlinear ODEs
+- Initial Value Problems
+- Boundary Value Problems
+- 13.2 Partial Differential Equations
+- Heat Equation
+- Wave Equation
+- Laplace Equation
+- Diffusion Equations
+- 13.3 Dynamical Systems
+- State Space
+- Fixed Points
+- Stability
+- Lyapunov Stability
+- Phase Portraits
+- Nonlinear Dynamics
+14. Geometry and Advanced Mathematics for AI
+- 14.1 Euclidean Geometry
+- Coordinate Geometry
+- Distances
+- Angles
+- Projections
+- Transformations
+- 14.2 Differential Geometry
+- Manifolds
+- Tangent Spaces
+- Cotangent Spaces
+- Riemannian Metrics
+- Geodesics
+- Curvature
+- Riemannian Optimization
+- 14.3 Projective Geometry
+- Homogeneous Coordinates
+- Perspective Transformations
+- Projective Transformations
+- Camera Geometry
+- 14.4 Topology
+- Topological Spaces
+- Open and Closed Sets
+- Continuity
+- Compactness
+- Connectedness
+- Metric Topology
+15. Advanced Algebra and Abstract Algebra
+- 15.1 Group Theory
+- Groups and Subgroups
+- Cyclic Groups
+- Permutation Groups
+- Group Homomorphisms
+- Group Isomorphisms
+- Normal Subgroups
+- Quotient Groups
+- 15.2 Ring Theory
+- Rings and Subrings
+- Integral Domains
+- Fields
+- Ideals
+- Quotient Rings
+- 15.3 Field Theory
+- Fields and Extensions
+- Finite Fields
+- Galois Theory Fundamentals
+16. Advanced Matrix and Tensor Mathematics
+- 16.1 Tensor Mathematics
+- Scalars, Vectors, Matrices and Tensors
+- Tensor Products
+- Tensor Contractions
+- Tensor Decomposition
+- Tensor Rank
+- CP Decomposition
+- Tucker Decomposition
+- Tensor Networks
+- 16.2 Advanced Matrix Theory
+- Matrix Functions
+- Matrix Exponential
+- Matrix Logarithm
+- Matrix Calculus Identities
+- Sylvester Equation
+- Schur Decomposition
+- Jordan Canonical Form
+17. Bayesian Mathematics and Probabilistic Modeling
+- 17.1 Bayesian Computation
+- Bayesian Networks
+- Graphical Models
+- Probabilistic Factorization
+- Variational Inference
+- Approximate Bayesian Inference
+- Laplace Approximation
+- Bayesian Model Selection
+- 17.2 Sampling Mathematics
+- Rejection Sampling
+- Importance Sampling
+- Gibbs Sampling
+- Metropolis-Hastings Algorithm
+- Hamiltonian Monte Carlo
+- Markov Chain Monte Carlo
+- Convergence Diagnostics
+18. Statistical Learning Theory
+- 18.1 Learning Theory
+- Empirical Risk Minimization
+- Structural Risk Minimization
+- Generalization Error
+- Bias-Variance Tradeoff
+- Overfitting and Underfitting
+- Uniform Convergence
+- 18.2 Generalization Bounds
+- PAC Learning
+- VC Dimension
+- Rademacher Complexity
+- Covering Numbers
+- Sample Complexity
+- No-Free-Lunch Theorems
+- 18.3 Advanced Learning Theory
+- Stability Theory
+- Algorithmic Generalization
+- Probably Approximately Correct Bounds
+- Information-Theoretic Generalization Bounds
+19. Game Theory and Decision Theory
+- 19.1 Game Theory
+- Strategic Games
+- Zero-Sum Games
+- Non-Zero-Sum Games
+- Nash Equilibrium
+- Mixed Strategies
+- Minimax Theorem
+- Cooperative Games
+- 19.2 Decision Theory
+- Utility Functions
+- Expected Utility
+- Risk-Sensitive Decisions
+- Sequential Decision Making
+- Multi-Armed Bandits
+- Regret Theory
+20. Causal Inference Mathematics
+- 20.1 Causal Foundations
+- Correlation vs Causation
+- Structural Causal Models
+- Directed Acyclic Graphs
+- Intervention Mathematics
+- Counterfactuals
+- 20.2 Causal Identification
+- Backdoor Criterion
+- Frontdoor Criterion
+- Confounding
+- Causal Effects
+- Potential Outcomes Framework
+- Do-Calculus
+21. Signal Processing and Fourier Mathematics
+- 21.1 Fourier Analysis
+- Fourier Series
+- Fourier Transform
+- Discrete Fourier Transform
+- Fast Fourier Transform Mathematics
+- Inverse Fourier Transform
+- Frequency Domain Analysis
+- 21.2 Signal Processing
+- Convolution
+- Correlation
+- Sampling Theorem
+- Nyquist-Shannon Theorem
+- Filtering
+- Low-Pass and High-Pass Filters
+- Wavelet Transform
+- 21.3 Advanced Signal Mathematics
+- Short-Time Fourier Transform
+- Spectral Analysis
+- Multiresolution Analysis
+- Z-Transform
+22. Advanced Information and Coding Theory
+- 22.1 Coding Theory
+- Error Detection
+- Error Correction
+- Hamming Distance
+- Linear Codes
+- Entropy Coding
+- Huffman Coding
+- 22.2 Advanced Information Theory
+- Minimum Description Length
+- Kolmogorov Complexity
+- Algorithmic Information Theory
+- Rate-Distortion Optimization
+23. Mathematical Foundations of Reinforcement Learning
+- 23.1 Dynamic Programming
+- Bellman Equations
+- Bellman Operators
+- Bellman Optimality
+- Contraction Mapping
+- Value Iteration
+- Policy Iteration
+- 23.2 Advanced RL Mathematics
+- Temporal Difference Mathematics
+- Advantage Functions
+- Policy Gradients
+- Policy Optimization
+- Trust Region Optimization
+- Distributional RL Mathematics
+- Off-Policy Evaluation
+- Average Reward and Discounted Reward
+24. Mathematical Foundations of Computer Vision
+- 24.1 Computational Geometry
+- Convex Hulls
+- Spatial Transformations
+- Coordinate Systems
+- Homogeneous Transformations
+- 24.2 3D Geometry
+- Rotation Matrices
+- Euler Angles
+- Quaternions
+- Rigid Body Transformations
+- Perspective Projection
+- Epipolar Geometry
+- Fundamental and Essential Matrices
+- Homography
+25. Advanced Mathematical Foundations of Deep Learning
+- 25.1 Neural Network Theory
+- Universal Approximation Theorem
+- Expressivity of Neural Networks
+- Neural Tangent Kernel
+- Mean Field Theory
+- Infinite-Width Neural Networks
+- 25.2 Advanced Gradient Mathematics
+- Backpropagation as Chain Rule
+- Higher-Order Gradients
+- Hessian Spectrum
+- Gradient Flow
+- Loss Landscape
+- Sharpness and Flatness
+- 25.3 Attention and Transformer Mathematics
+- Scaled Dot-Product Attention
+- Softmax Mathematics
+- Positional Encoding
+- Rotary Position Embeddings
+- Attention Complexity
+- Low-Rank Attention
+- Kernelized Attention
+26. Mathematical Foundations of Advanced Research
+- 26.1 Asymptotic Analysis
+- Big-O Analysis
+- Little-o Notation
+- Asymptotic Equivalence
+- Asymptotic Convergence
+- Perturbation Theory
+- 26.2 Advanced Proof Techniques
+- Mathematical Induction (Advanced)
+- Constructive Proofs
+- Existence and Uniqueness Proofs
+- Inequality Techniques
+- Bounding Techniques
+- Counterexample Construction
+- 26.3 Approximation Theory
+- Polynomial Approximation
+- Function Approximation
+- Splines
+- Orthogonal Polynomials
+- Approximation Error Bounds
+27. Complex Analysis
+- 27.1 Complex Numbers (Advanced)
+- Complex Functions
+- Complex Differentiation
+- Analytic Functions
+- Cauchy-Riemann Equations
+- Harmonic Functions
+- 27.2 Complex Integration
+- Contour Integration
+- Cauchy's Integral Theorem
+- Cauchy's Integral Formula
+- Residue Theorem
+- Laurent Series
+- Taylor Series in Complex Plane
+- 27.3 Advanced Topics
+- Conformal Mapping
+- Complex Fourier Analysis
+- Singularities
+- Analytic Continuation
+28. Approximate Inference and Variational Mathematics
+- 28.1 Variational Calculus
+- Functionals
+- Variational Derivatives
+- Euler-Lagrange Equations
+- Calculus of Variations
+- Functional Optimization
+- 28.2 Variational Inference
+- Evidence Lower Bound (ELBO)
+- Variational Distributions
+- Mean-Field Approximation
+- Coordinate Ascent Variational Inference
+- Reparameterization Trick
+- Amortized Inference
+29. Optimal Control Theory
+- 29.1 Control Fundamentals
+- State-Space Models
+- Controllability
+- Observability
+- Stability of Systems
+- 29.2 Optimal Control
+- Pontryagin's Maximum Principle
+- Hamilton-Jacobi-Bellman Equation
+- Linear Quadratic Regulator
+- Model Predictive Control
+- Optimal Trajectory Planning
+30. Advanced Time Series Mathematics
+- 30.1 Time Series Theory
+- Autoregressive Models
+- Moving Average Models
+- ARMA and ARIMA
+- Stationarity
+- Autocovariance
+- Partial Autocorrelation
+- 30.2 Advanced Time Series
+- State-Space Models
+- Kalman Filters
+- Hidden Markov Models
+- Spectral Density
+- Gaussian Processes
+31. Kernel Methods and Reproducing Kernel Mathematics
+- 31.1 Kernel Mathematics
+- Kernel Functions
+- Positive Definite Kernels
+- Mercer Theorem
+- Kernel Matrices
+- Feature Maps
+- 31.2 Kernel Learning
+- Kernel PCA
+- Kernel Ridge Regression
+- Support Vector Machines Mathematics
+- Gaussian Process Regression
+- RKHS Optimization
+32. Mathematical Morphology and Image Mathematics
+- 32.1 Image Mathematics
+- 2D Convolution
+- Correlation
+- Image Gradients
+- Edge Detection Mathematics
+- Spatial Filtering
+- 32.2 Mathematical Morphology
+- Dilation
+- Erosion
+- Opening
+- Closing
+- Morphological Reconstruction
+- Distance Transforms
+33. Ergodic Theory and Advanced Dynamical Systems
+- 33.1 Ergodic Theory
+- Measure-Preserving Transformations
+- Ergodicity
+- Mixing
+- Ergodic Theorems
+- 33.2 Advanced Dynamical Systems
+- Nonlinear Systems
+- Bifurcation Theory
+- Attractors
+- Chaos Theory
+- Lyapunov Exponents
+34. Advanced Mathematical Physics
+- 34.1 Statistical Mechanics
+- Microstates and Macrostates
+- Partition Functions
+- Boltzmann Distribution
+- Free Energy
+- Energy-Based Models
+- 34.2 Mathematical Physics
+- Hamiltonian Mechanics
+- Lagrangian Mechanics
+- Variational Principles
+- Statistical Field Theory Fundamentals
+35. Advanced Optimization and Sparse Mathematics
+- 35.1 Sparse Optimization
+- Sparse Representations
+- L0 and L1 Optimization
+- Compressed Sensing
+- Restricted Isometry Property
+- Basis Pursuit
+- Sparse Recovery
+- 35.2 Matrix Completion
+- Matrix Completion Theory
+- Nuclear Norm Minimization
+- Matrix Factorization
+- Low-Rank Recovery
+36. Mathematical Foundations of Cryptography and Privacy
+- 36.1 Differential Privacy
+- Sensitivity
+- Privacy Loss
+- Laplace Mechanism
+- Gaussian Mechanism
+- Composition Theorems
+- Rényi Differential Privacy
+- 36.2 Secure Computation Mathematics
+- Modular Arithmetic
+- Finite Fields
+- Number Theory
+- Polynomial Rings
+- Homomorphic Encryption Fundamentals
+37. Category Theory
+- 37.1 Fundamentals
+- Categories
+- Objects and Morphisms
+- Composition
+- Identity Morphisms
+- Functors
+- Natural Transformations
+- 37.2 Advanced Category Theory
+- Limits and Colimits
+- Products and Coproducts
+- Monads
+- Adjunctions
+- Cartesian Closed Categories
+38. Optimal Transport Theory
+- 38.1 Fundamentals
+- Transportation Problem
+- Couplings
+- Cost Functions
+- Wasserstein Distance
+- Earth Mover's Distance
+- 38.2 Advanced Optimal Transport
+- Kantorovich Formulation
+- Monge Formulation
+- Kantorovich Duality
+- Entropic Regularization
+- Sinkhorn Algorithm Mathematics
+- Gradient Flows in Wasserstein Space
+39. Information Geometry
+- 39.1 Statistical Manifolds
+- Statistical Models as Manifolds
+- Fisher Information Matrix
+- Fisher-Rao Metric
+- Fisher Information Geometry
+- 39.2 Advanced Information Geometry
+- Natural Gradient
+- Geodesics
+- Amari-Chentsov Tensor
+- Dual Affine Connections
+- Statistical Divergences
+40. Representation Theory
+- 40.1 Fundamentals
+- Groups and Representations
+- Linear Representations
+- Group Actions
+- Invariant Subspaces
+- Irreducible Representations
+- 40.2 Advanced Representation Theory
+- Character Theory
+- Lie Group Representations
+- Lie Algebra Representations
+- Group Equivariant Mathematics
+41. Lie Groups and Lie Algebras
+- 41.1 Lie Groups
+- Continuous Groups
+- Matrix Lie Groups
+- Rotation Groups
+- Special Orthogonal Groups
+- Special Euclidean Groups
+- 41.2 Lie Algebras
+- Lie Brackets
+- Exponential Map
+- Adjoint Representation
+- Lie Group Actions
+- Lie Algebra Applications
+42. Algebraic Topology
+- 42.1 Fundamentals
+- Topological Spaces
+- Simplicial Complexes
+- Homotopy
+- Homology
+- Cohomology
+- 42.2 Topological Data Analysis
+- Persistent Homology
+- Betti Numbers
+- Filtrations
+- Persistence Diagrams
+- Mapper Algorithm Mathematics
+43. Geometric Measure Theory
+- 43.1 Fundamentals
+- Hausdorff Measure
+- Hausdorff Dimension
+- Fractal Dimension
+- Rectifiable Sets
+- 43.2 Advanced Topics
+- Geometric Integration
+- Currents
+- Minimal Surfaces
+- Geometric Variational Problems
+44. Number Theory
+- 44.1 Elementary Number Theory
+- Divisibility
+- Prime Numbers
+- Modular Arithmetic
+- Greatest Common Divisor
+- Euclidean Algorithm
+- Chinese Remainder Theorem
+- 44.2 Advanced Number Theory
+- Congruences
+- Finite Fields
+- Diophantine Equations
+- Algebraic Number Theory
+- Analytic Number Theory
+45. Mathematical Logic and Computability Theory
+- 45.1 Mathematical Logic
+- Propositional Logic
+- Predicate Logic
+- First-Order Logic
+- Formal Systems
+- Completeness
+- Soundness
+- 45.2 Computability
+- Turing Machines
+- Computable Functions
+- Decidability
+- Undecidability
+- Computational Complexity Theory
+- P and NP
+- NP-Completeness
+46. Advanced Approximation and Polynomial Mathematics
+- 46.1 Polynomial Mathematics
+- Orthogonal Polynomials
+- Legendre Polynomials
+- Chebyshev Polynomials
+- Hermite Polynomials
+- Laguerre Polynomials
+- 46.2 Approximation Theory
+- Minimax Approximation
+- Uniform Approximation
+- Polynomial Interpolation
+- Splines
+- Fourier Approximation
+- Approximation Error Bounds
+47–55. Remaining Mathematics Domains
+47. High-Dimensional Probability & Random Matrix Theory
+- Concentration of measure
+- Sub-Gaussian and sub-exponential distributions
+- Random vectors and random matrices
+- Marchenko–Pastur law
+- Wigner semicircle law
+- Spectral norm bounds
+- Matrix concentration inequalities
+48. Convex Geometry
+- Convex bodies
+- Support functions
+- Polar duality
+- Minkowski sums
+- Convex volume
+- High-dimensional geometric phenomena
+49. Inverse Problems & Regularization Theory
+- Ill-posed problems
+- Hadamard well-posedness
+- Tikhonov regularization
+- Identifiability
+- Regularization theory
+- Bayesian inverse problems
+- Reconstruction and stability
+50. Robust Statistics
+- Robust estimators
+- M-estimators
+- Influence functions
+- Breakdown point
+- Heavy-tailed distributions
+- Robust covariance estimation
+- Adversarial robustness foundations
+51. Online Learning Theory
+- Online convex optimization
+- Regret bounds
+- Mirror descent
+- Follow-the-Regularized-Leader
+- Expert advice algorithms
+- Sequential prediction
+52. Optimal Experimental Design
+- Fisher information-based design
+- D-optimality
+- A-optimality
+- E-optimality
+- Adaptive experiment design
+- Sequential experimental design
+53. Abstract Harmonic Analysis
+- Locally compact groups
+- Haar measure
+- Characters
+- Fourier analysis on groups
+- Group representations in harmonic analysis
+54. Advanced Numerical PDEs
+- Finite difference methods
+- Finite element methods
+- Finite volume methods
+- Spectral methods
+- Stability and convergence analysis
+- Numerical solutions of diffusion and wave equations
+55. Probabilistic Numerics
+- Bayesian numerical methods
+- Probabilistic integration
+- Probabilistic linear algebra
+- Uncertainty in numerical computation
+- Gaussian-process-based numerical methods
+56–65. Additional specialized mathematics
+56. Asymptotic Statistics
+- Asymptotic normality and consistency
+- Fisher information
+- Delta method
+- Slutsky's theorem
+- Likelihood ratio, Wald and score tests
+- Semiparametric efficiency
+57. Nonparametric Statistics
+- Kernel density estimation
+- Nonparametric regression
+- Splines and smoothing
+- Bias–variance trade-off
+- Minimax estimation
+- Convergence rates
+58. Extreme Value Theory
+- Extreme value distributions
+- Generalized extreme value distribution
+- Generalized Pareto distribution
+- Tail estimation
+- Rare-event probability
+59. Copula Theory
+- Copula functions
+- Sklar's theorem
+- Gaussian and Archimedean copulas
+- Tail dependence
+- Multivariate dependence modeling
+60. Fractional Calculus
+- Fractional derivatives
+- Fractional integrals
+- Caputo and Riemann–Liouville operators
+- Fractional differential equations
+- Memory-dependent dynamical systems
+61. Non-smooth Analysis
+- Subdifferentials
+- Generalized gradients
+- Clarke calculus
+- Proximal operators
+- Variational inequalities
+62. Set-Valued and Variational Analysis
+- Set-valued mappings
+- Normal cones
+- Monotone operators
+- Maximal monotone operators
+- Variational inequalities
+- Complementarity problems
+63. Monge–Ampère Equations
+- Fully nonlinear PDEs
+- Convex solutions
+- Optimal transport connection
+- Regularity and existence
+- Applications to geometric problems
+64. Spectral Graph Theory
+- Graph Laplacian
+- Eigenvalues and eigenvectors of graphs
+- Cheeger inequalities
+- Spectral clustering theory
+- Graph signal processing
+65. Quantum Information Mathematics
+- Hilbert-space quantum states
+- Density matrices
+- Tensor-product states
+- Quantum entropy
+- Quantum channels
+- Quantum information measures
+
+66–75. Further specialized mathematics
+66. Matrix Analysis
+- Singular value inequalities
+- Eigenvalue perturbation theory
+- Weyl and Hoffman–Wielandt inequalities
+- Majorization theory
+- Matrix monotone and convex functions
+67. Perturbation Theory
+- Regular and singular perturbation
+- Eigenvalue perturbation
+- Asymptotic expansions
+- Stability under small disturbances
+- Sensitivity analysis
+68. Spectral Theory of Operators
+- Self-adjoint operators
+- Compact operators
+- Resolvent and spectrum
+- Spectral decomposition
+- Unbounded operators
+69. Nonlinear Functional Analysis
+- Fixed-point theorems
+- Nonlinear operators
+- Monotone mappings
+- Banach and Schauder fixed-point theorems
+- Existence of nonlinear solutions
+70. Multivariate Statistical Analysis
+- Multivariate normal distributions
+- MANOVA
+- Canonical correlation analysis
+- Factor analysis
+- Discriminant analysis
+- Multivariate hypothesis testing
+71. Survival Analysis
+- Survival and hazard functions
+- Kaplan–Meier estimator
+- Cox proportional hazards model
+- Censoring and truncation
+- Competing risks
+72. Spatial Statistics and Spatial Processes
+- Spatial point processes
+- Gaussian random fields
+- Kriging
+- Spatial covariance
+- Geostatistical modeling
+73. Reliability Theory
+- Failure-time distributions
+- Reliability functions
+- Hazard rates
+- System reliability
+- Stochastic failure models
+74. Mathematical Morphology on Graphs
+- Graph-based dilation and erosion
+- Morphological operators
+- Connectivity
+- Graph-based image structures
+75. Combinatorial Optimization
+- Linear and integer programming
+- Network flows
+- Matching and assignment
+- Matroids
+- Submodular optimization
+- Approximation algorithms
